@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import './App.css'
 import FilterButtons from './components/FilterButtons'
-import TodoForm from './components/todoform'
+import TodoForm from './components/TodoForm'
 import TodoItem from './components/TodoItem'
 import Total from './components/Total'
 
